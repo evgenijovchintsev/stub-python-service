@@ -1,0 +1,8 @@
+name: qa-break-ci
+on: pull_request
+jobs:
+  break:
+    runs-on: ubuntu-latest
+    steps:
+      - name: break
+        run: exit 1
